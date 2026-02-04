@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In UI</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: #f6f7fb;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .container {
+      background: white;
+      width: 350px;
+      padding: 30px 25px;
+      border-radius: 8px;
+      text-align: center;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .logo {
+      width: 50px;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-size: 16px;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .input-box {
+      position: relative;
+      margin-bottom: 15px;
+    }
+
+    .input-box input {
+      width: 100%;
+      padding: 10px 40px 10px 35px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      outline: none;
+      font-size: 13px;
+    }
+
+    .input-box i {
+      position: absolute;
+      left: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #999;
+      font-size: 14px;
+    }
+
+    .eye {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #999;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .remember {
+      display: flex;
+      align-items: center;
+      font-size: 12px;
+      margin-bottom: 15px;
+      color: #444;
+    }
+
+    .remember input {
+      margin-right: 6px;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      background: #3da9fc;
+      border: none;
+      border-radius: 20px;
+      color: white;
+      font-size: 13px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #2d93e6;
+    }
+
+    .footer {
+      position: absolute;
+      bottom: 10px;
+      font-size: 11px;
+      color: gray;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <img src="c:\Users\go back.LAPTOP-463DSN4D\Pictures\Screenshots\Screenshot 2026-02-04 204240.png" class="logo">
+
+    <h2>Connect us professionally</h2>
+
+    <div class="input-box">
+      <i>📧</i>
+      <input type="email" placeholder="Email">
+    </div>
+
+    <div class="input-box">
+      <i>🔒</i>
+      <input type="password" placeholder="Password">
+      <span class="eye">👁</span>
+    </div>
+
+    <div class="remember">
+      <input type="checkbox" checked>
+      <label>Remember Me</label>
+    </div>
+
+    <button>Sign In</button>
+  </div>
+
+  <div class="footer">
+    Kigali, Rwanda
+  </div>
+
+</body>
+</html>
